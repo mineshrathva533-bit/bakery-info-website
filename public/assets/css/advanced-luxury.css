@@ -1,0 +1,699 @@
+/* ==========================================================================
+   MOHANLALJI & SONS - ADVANCED LUXURY UI DESIGN SYSTEM
+   Royal Confectionery, Dry Fruits & Artisanal Savories
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --royal-font-display: 'Cinzel', serif;
+  --royal-font-body: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+  
+  /* Royal Gold & Heritage Palette */
+  --royal-gold-light: #F9E79F;
+  --royal-gold: #D4AF37;
+  --royal-gold-dark: #9A7B1C;
+  --royal-gold-gradient: linear-gradient(135deg, #FDE68A 0%, #D4AF37 50%, #92400E 100%);
+  --royal-gold-glow: 0 8px 32px rgba(212, 175, 55, 0.25);
+  
+  /* Obsidian & Velvet Dark */
+  --royal-dark-900: #0B0F19;
+  --royal-dark-800: #111827;
+  --royal-dark-700: #1F2937;
+  --royal-dark-surface: rgba(17, 24, 39, 0.85);
+  
+  /* Cream & Pure Pearl */
+  --royal-cream: #FCF9F2;
+  --royal-ivory: #F7F3E9;
+  
+  /* Accents */
+  --royal-ruby: #E11D48;
+  --royal-emerald: #059669;
+  --royal-emerald-glow: 0 4px 20px rgba(5, 150, 105, 0.35);
+
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(212, 175, 55, 0.2);
+  --glass-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+}
+
+[data-bs-theme="dark"] {
+  --glass-bg: rgba(17, 24, 39, 0.8);
+  --glass-border: rgba(212, 175, 55, 0.25);
+  --glass-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  font-family: var(--royal-font-body);
+  letter-spacing: -0.01em;
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--royal-font-display);
+  letter-spacing: 0.02em;
+}
+
+/* --------------------------------------------------------------------------
+   GLASSMORPHISM & LUXURY CARDS
+-------------------------------------------------------------------------- */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.25rem;
+}
+
+.glass-pill {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.royal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--royal-gold-gradient);
+  color: #1A120B;
+  border-radius: 9999px;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
+}
+
+.royal-badge-emerald {
+  background: linear-gradient(135deg, #34D399 0%, #059669 100%);
+  color: #FFFFFF;
+  box-shadow: var(--royal-emerald-glow);
+}
+
+/* --------------------------------------------------------------------------
+   GOLD ACCENT & TEXT GRADIENTS
+-------------------------------------------------------------------------- */
+.text-gold-gradient {
+  background: var(--royal-gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.border-royal-gold {
+  border-color: var(--royal-gold) !important;
+}
+
+.btn-royal-gold {
+  background: var(--royal-gold-gradient);
+  color: #1A120B !important;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: none;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.3);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-royal-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.45);
+  color: #000000 !important;
+}
+
+.btn-royal-outline {
+  border: 1.5px solid var(--royal-gold);
+  color: var(--royal-gold);
+  background: transparent;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-royal-outline:hover {
+  background: var(--royal-gold);
+  color: #1A120B;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   INTERACTIVE PRODUCT & CATEGORY CARDS
+-------------------------------------------------------------------------- */
+.luxury-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: var(--bs-card-bg);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  position: relative;
+}
+
+[data-bs-theme="dark"] .luxury-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.luxury-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.12), 0 0 0 1px var(--royal-gold);
+}
+
+[data-bs-theme="dark"] .luxury-card:hover {
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--royal-gold);
+}
+
+.luxury-card .product-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  background-color: #F8F9FA;
+  border-radius: 1rem 1rem 0 0;
+}
+
+[data-bs-theme="dark"] .luxury-card .product-img-wrapper {
+  background-color: #161F30;
+}
+
+.luxury-card .product-img-wrapper img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.luxury-card:hover .product-img-wrapper img.main-img {
+  transform: scale(1.08);
+}
+
+.luxury-card .product-hover-actions {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 5;
+  padding: 0 12px;
+}
+
+.luxury-card:hover .product-hover-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Category Circle Cards */
+.category-circle-card {
+  text-align: center;
+  transition: all 0.35s ease;
+  text-decoration: none !important;
+  display: block;
+}
+
+.category-circle-card .icon-wrapper {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(212, 175, 55, 0.05));
+  border: 1px solid var(--glass-border);
+  position: relative;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.category-circle-card:hover .icon-wrapper {
+  transform: scale(1.08);
+  border-color: var(--royal-gold);
+  box-shadow: 0 10px 28px rgba(212, 175, 55, 0.3);
+}
+
+.category-circle-card .icon-wrapper img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.category-circle-card:hover .icon-wrapper img {
+  transform: scale(1.1);
+}
+
+/* --------------------------------------------------------------------------
+   FLOATING WHATSAPP & DIRECT ACTIONS
+-------------------------------------------------------------------------- */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  z-index: 1050;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.25rem;
+  background: #25D366;
+  color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 9999px;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  text-decoration: none !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: pulse-wa 2.5s infinite;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.06) translateY(-3px);
+  box-shadow: 0 15px 35px rgba(37, 211, 102, 0.6);
+  color: #FFFFFF;
+}
+
+@keyframes pulse-wa {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* --------------------------------------------------------------------------
+   ADMIN PANEL ENHANCEMENTS
+-------------------------------------------------------------------------- */
+.admin-sidebar {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border-right: 1px solid var(--glass-border);
+  min-height: calc(100vh - 4.5rem);
+}
+
+.admin-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.85rem;
+  font-weight: 600;
+  font-size: 0.925rem;
+  color: var(--bs-body-color);
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+  margin-bottom: 0.35rem;
+}
+
+.admin-nav-item:hover {
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--royal-gold);
+  transform: translateX(4px);
+}
+
+.admin-nav-item.active {
+  background: var(--royal-gold-gradient);
+  color: #1A120B !important;
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.3);
+}
+
+.admin-stat-card {
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.admin-stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.shimmer-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-effect::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transform: translateX(-100%);
+  animation: shimmer 2.5s infinite;
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--royal-gold);
+}
+
+/* --------------------------------------------------------------------------
+   PROFESSIONAL E-COMMERCE LUXURY ADDITIONS
+-------------------------------------------------------------------------- */
+
+/* Vegetarian Dot Indicator */
+.veg-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid #059669;
+  border-radius: 4px;
+  background: #FFFFFF;
+  padding: 2px;
+  flex-shrink: 0;
+}
+
+.veg-indicator::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #059669;
+}
+
+/* Luxury Price Display */
+.price-tag-gold {
+  font-family: var(--royal-font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  background: var(--royal-gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+.price-mrp {
+  font-size: 0.8rem;
+  color: #9CA3AF;
+  text-decoration: line-through;
+  margin-left: 0.4rem;
+}
+
+.save-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 9999px;
+  background: rgba(5, 150, 105, 0.12);
+  color: #059669;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+  margin-left: 0.4rem;
+}
+
+/* Star Rating */
+.star-rating-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #D97706;
+}
+
+.star-rating-box i {
+  color: #F59E0B;
+}
+
+/* Weight / Pack Badge */
+.pack-weight-pill {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--royal-gold-dark);
+  background: rgba(212, 175, 55, 0.1);
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Live Search Bar */
+.search-glass-container {
+  position: relative;
+  max-width: 480px;
+  width: 100%;
+}
+
+.search-glass-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.85rem;
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+  color: var(--bs-body-color);
+  font-size: 0.9rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.search-glass-input:focus {
+  outline: none;
+  border-color: var(--royal-gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25), 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.search-glass-icon {
+  position: absolute;
+  top: 50%;
+  left: 1.1rem;
+  transform: translateY(-50%);
+  color: var(--royal-gold);
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+/* Filter Buttons */
+.filter-chip-btn {
+  border-radius: 9999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.825rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--bs-body-color);
+  cursor: pointer;
+  text-decoration: none !important;
+}
+
+.filter-chip-btn:hover {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: var(--royal-gold);
+  color: var(--royal-gold-dark);
+  transform: translateY(-2px);
+}
+
+.filter-chip-btn.active {
+  background: var(--royal-gold-gradient);
+  color: #1A120B !important;
+  border-color: var(--royal-gold);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+}
+
+/* WhatsApp Direct CTA Button */
+.btn-whatsapp-order {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #FFFFFF !important;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.825rem;
+  padding: 0.5rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+  text-decoration: none !important;
+}
+
+.btn-whatsapp-order:hover {
+  background: linear-gradient(135deg, #1ebe5d 0%, #0d7065 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.45);
+  color: #FFFFFF !important;
+}
+
+/* Uniform Product Card Alignment */
+.luxury-card {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.luxury-card .product-img-wrapper {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+}
+
+.luxury-card .product-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+/* --------------------------------------------------------------------------
+   PRODUCT DETAILS PAGE & INTERACTIVE SELECTORS
+-------------------------------------------------------------------------- */
+.weight-selector-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.weight-pill-btn {
+  border: 1.5px solid var(--glass-border);
+  background: var(--glass-bg);
+  border-radius: 9999px;
+  padding: 0.5rem 1.15rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--bs-body-color);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  user-select: none;
+}
+
+.weight-pill-btn:hover {
+  border-color: var(--royal-gold);
+  background: rgba(212, 175, 55, 0.1);
+  transform: translateY(-2px);
+}
+
+.weight-pill-btn.active {
+  border-color: var(--royal-gold);
+  background: var(--royal-gold-gradient);
+  color: #1A120B !important;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.35);
+}
+
+/* Quantity Stepper */
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--glass-border);
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  padding: 0.25rem 0.5rem;
+}
+
+.qty-stepper button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--bs-body-color);
+  font-weight: bold;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.qty-stepper button:hover {
+  background: rgba(212, 175, 55, 0.2);
+  color: var(--royal-gold-dark);
+}
+
+.qty-stepper input {
+  width: 45px;
+  text-align: center;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  color: var(--bs-body-color);
+  font-size: 0.95rem;
+  -moz-appearance: textfield;
+}
+
+.qty-stepper input::-webkit-outer-spin-button,
+.qty-stepper input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Product Info Tabs / Accordion */
+.luxury-specs-table {
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.luxury-specs-table tr {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+[data-bs-theme="dark"] .luxury-specs-table tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.luxury-specs-table td {
+  padding: 0.65rem 0;
+}
+
+.luxury-specs-table td:first-child {
+  font-weight: 600;
+  color: #6B7280;
+  width: 38%;
+}
+
+/* Product Thumbnail Active Styling */
+.product-thumb {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent !important;
+}
+
+.product-thumb:hover {
+  border-color: rgba(212, 175, 55, 0.5) !important;
+  transform: translateY(-2px);
+}
+
+.product-thumb.active {
+  border-color: var(--royal-gold) !important;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+}
+
